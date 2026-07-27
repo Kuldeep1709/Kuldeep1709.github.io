@@ -190,14 +190,33 @@ a { color: var(--link); }
     position: static;
     width: 100%;
     height: auto;
-    flex-direction: row;
-    flex-wrap: wrap;
+    flex-direction: column;
     align-items: center;
-    gap: 16px;
+    padding: 24px 16px;
+    gap: 20px;
   }
-  .sidebar nav { flex-direction: row; flex-wrap: wrap; }
-  .sidebar nav a { border-bottom: none; }
-  .contact-links { margin-top: 0; }
+  .avatar {
+    width: 120px;
+    height: 120px;
+  }
+  .sidebar nav { 
+    flex-direction: row; 
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 15px;
+  }
+  .sidebar nav a { 
+    border-bottom: none; 
+    padding: 4px 8px;
+  }
+  .contact-links { 
+    margin-top: 0; 
+    flex-direction: row; 
+    flex-wrap: wrap; 
+    justify-content: center;
+    border-top: none;
+    padding-top: 0;
+  }
   .content { padding: 28px 20px; }
   .project-header { flex-direction: column; }
 }
