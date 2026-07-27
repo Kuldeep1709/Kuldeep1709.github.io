@@ -1,0 +1,222 @@
+:root {
+  --sidebar-bg: #2b2b2b;
+  --sidebar-text: #e8e8e8;
+  --sidebar-muted: #9a9a9a;
+  --content-bg: #f3e9ee;
+  --content-panel: #fdf9fb;
+  --text: #1c1c1c;
+  --rule: #cfcfcf;
+  --link: #2a5db0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--text);
+  background: var(--content-bg);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.avatar {
+  width: 185px;
+  height: 185px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #4a4a4a;
+  display: block;
+  margin: 0 auto;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar nav a {
+  color: var(--sidebar-text);
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid #454545;
+  font-size: 15px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a:focus-visible {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.sidebar nav a.active {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.contact-links {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  border-top: 1px solid #454545;
+  padding-top: 16px;
+}
+
+.contact-links a {
+  color: var(--sidebar-muted);
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  color: #ffffff;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 48px 60px;
+  max-width: 1050px;
+}
+
+.content section { margin-bottom: 40px; }
+
+h1 { margin: 0 0 12px 0; font-size: 30px; }
+h2 { margin: 0 0 12px 0; font-size: 22px; }
+
+hr {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 0 0 20px 0;
+}
+
+p { line-height: 1.6; }
+
+.plain-list,
+.project-list,
+.skill-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plain-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.plain-list li:first-child { padding-top: 4px; }
+.plain-list li:last-child { border-bottom: none; }
+
+.plain-list .meta { font-style: italic; color: #444; margin-top: 2px; }
+
+.circle-list {
+  list-style-type: circle;
+  padding-left: 24px;
+  margin: 10px 0 20px 0;
+}
+
+.two-col-list {
+  column-count: 2;
+  column-gap: 40px;
+}
+
+.two-col-list li {
+  break-inside: avoid;
+}
+
+.circle-list li {
+  padding: 4px 0;
+  line-height: 1.6;
+}
+
+.project-list li { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.project-list li:first-child { padding-top: 4px; }
+.project-list li:last-child { border-bottom: none; }
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-header .dates { font-style: italic; color: #555; font-size: 14px; }
+
+.project-list .guide { font-style: italic; margin: 4px 0 8px 0; }
+
+.project-list ul { margin: 6px 0 0 0; padding-left: 20px; }
+.project-list ul li { border: none; padding: 3px 0; }
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tags li {
+  background: var(--content-panel);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+a { color: var(--link); }
+
+/* Responsive */
+@media (max-width: 720px) {
+  body { flex-direction: column; }
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+  }
+  .sidebar nav { flex-direction: row; flex-wrap: wrap; }
+  .sidebar nav a { border-bottom: none; }
+  .contact-links { margin-top: 0; }
+  .content { padding: 28px 20px; }
+  .project-header { flex-direction: column; }
+}
+
+.contact-links a i,
+.plain-list li i {
+  margin-right: 5px;
+}
+
+.latex-a {
+  text-transform: uppercase;
+  font-size: 0.75em;
+  vertical-align: 0.25em;
+  margin-left: -0.36em;
+  margin-right: -0.15em;
+}
+.latex-e {
+  text-transform: uppercase;
+  vertical-align: -0.25em;
+  margin-left: -0.166em;
+  margin-right: -0.125em;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kuldeep — Research and academic projects.">
+  <title>Kuldeep: Projects</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+  <aside class="sidebar">
+    <img src="assets/profile.jpeg" alt="Kuldeep" class="avatar">
+
+    <nav>
+      <a href="index.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="courses.html">Courses</a>
+      <a href="skills.html">Skills</a>
+    </nav>
+
+    <div class="contact-links">
+      <a href="mailto:kuldeepjatav@iisc.ac.in">
+        <i class="fa-solid fa-envelope"></i> Email
+      </a>
+      <a href="https://www.linkedin.com/in/kuldeep1709/" target="_blank" rel="noopener">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://github.com/Kuldeep1709" target="_blank" rel="noopener">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+    </div>
+  </aside>
+
+  <main class="content">
+    <section id="projects">
+      <h1>Projects</h1>
+      <hr>
+      <ul class="project-list">
+        <li>
+          <div class="project-header">
+            <strong>Multi Model RAG Chatbot for Heavy Machinery</strong>
+            <span class="dates"><a href="https://github.com/orgs/IISc-DSAI/repositories" target="_blank" rel="noopener"
+                style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+          </div>
+          <ul class="circle-list">
+            <li>Developed a multimodal RAG assistant using <strong>LangGraph</strong>, integrating Qwen2.5-VL for image
+              understanding, LightRAG for <strong>knowledge graph</strong> construction, and Claude 3 Sonnet for
+              context-aware response generation.</li>
+            <li>Integrated the Model Context Protocol (<strong>MCP</strong>) to enable live web search, YouTube
+              transcript summarization, and structured data extraction, supporting comprehensive multi source document
+              analysis and question answering.</li>
+            <li>For demonstration designed and deployed a scalable Frontend with Streamlit, Backend with Django REST
+              Framework, and FastAPI, enabling efficient workflow orchestration, session persistence, and execution
+              monitoring.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="project-header">
+            <strong>C Code Visualizer</strong>
+            <span class="dates"><a href="https://github.com/Kuldeep1709/C-Code-Visualizer" target="_blank"
+                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+          </div>
+          <ul class="circle-list">
+            <li>Built a browser based C debugger supporting compilation and interactive execution.</li>
+            <li>Integrated <strong>GDB MI</strong> through a C++ execution engine to expose program state, including
+              stack frames, local variables, and standard output.</li>
+            <li>Developed a <strong>FastAPI</strong> middleware with REST and WebSocket endpoints for low-latency
+              communication and isolated user sessions.</li>
+            <li>Implemented a responsive <strong>React</strong> interface with execution history and real-time
+              visualization of debugging state.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="project-header">
+            <strong>Particle Simulation using SFML</strong>
+            <span class="dates"><a href="https://github.com/Kuldeep1709/Particle-Simulations" target="_blank"
+                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+          </div>
+          <ul class="circle-list">
+            <li>Developed a real time particle simulation incorporating inverse distance squared repulsive force
+              interactions between particles using SFML.</li>
+            <li>Benchmarked execution time and frame rates, analyzing trade-offs between CPU and GPU approaches.</li>
+            <li>Implemented on both CPU and GPU(Cuda) to demonstrate the differences in performance between CPU and GPU
+              at <strong>IISc Open Day 2026</strong>.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="project-header">
+            <strong>Eigen Matrices Expression Evaluator</strong>
+            <span class="dates"><a href="https://github.com/Kuldeep1709/Expression-Evaluator-Eigen-CPP" target="_blank"
+                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+          </div>
+          <ul class="circle-list">
+            <li>Built a C++ expression evaluator tool for Eigen matrices, supporting efficient evaluation of algebraic
+              and element-wise matrix operations, supporting all standard binary and unary operators(i.e., Addition,
+              Logarithm, Exponentiation, etc.).</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="project-header">
+            <strong>Ultra Large Numbers in C++</strong>
+            <span class="dates"><a href="https://github.com/Kuldeep1709/Ultra_Large_Numbers.git" target="_blank"
+                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+          </div>
+          <ul class="circle-list">
+            <li>For handling arbitrarily large numbers beyond 2<sup>64</sup> in C++, supporting basic arithmetic
+              operations.</li>
+            <li>Designed and implemented custom data structures and algorithms from the ground up to efficiently handle
+              computations involving ultra large integers, using the basic principles of object-oriented programming.
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+
+</html>
