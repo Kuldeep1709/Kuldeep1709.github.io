@@ -6,7 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Kuldeep — Research and academic projects.">
   <title>Kuldeep: Projects</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');</script>
 </head>
@@ -36,9 +40,9 @@
       <a href="https://github.com/Kuldeep1709" target="_blank" rel="noopener" title="GitHub">
         <i class="fa-brands fa-github"></i>
       </a>
-      <a onclick="toggleTheme()" style="cursor: pointer;" title="Toggle Theme">
+      <button type="button" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme">
         <i class="fa-solid fa-moon" id="theme-icon"></i>
-      </a>
+      </button>
     </div>
   </aside>
 
@@ -51,7 +55,7 @@
           <div class="project-header">
             <strong>Multi Model RAG Chatbot for Heavy Machinery</strong>
             <span class="dates"><a href="https://github.com/orgs/IISc-DSAI/repositories" target="_blank" rel="noopener"
-                style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+               >GitHub <i class="fa-brands fa-github"></i></a></span>
           </div>
           <ul class="circle-list">
             <li>Developed a multimodal RAG assistant using <strong>LangGraph</strong>, integrating Qwen2.5-VL for image
@@ -69,7 +73,7 @@
           <div class="project-header">
             <strong>C Code Visualizer</strong>
             <span class="dates"><a href="https://github.com/Kuldeep1709/C-Code-Visualizer" target="_blank"
-                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+                rel="noopener">GitHub <i class="fa-brands fa-github"></i></a></span>
           </div>
           <ul class="circle-list">
             <li>Built a browser based C debugger supporting compilation and interactive execution.</li>
@@ -86,7 +90,7 @@
           <div class="project-header">
             <strong>Particle Simulation using SFML</strong>
             <span class="dates"><a href="https://github.com/Kuldeep1709/Particle-Simulations" target="_blank"
-                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+                rel="noopener">GitHub <i class="fa-brands fa-github"></i></a></span>
           </div>
           <ul class="circle-list">
             <li>Developed a real time particle simulation incorporating inverse distance squared repulsive force
@@ -101,7 +105,7 @@
           <div class="project-header">
             <strong>Eigen Matrices Expression Evaluator</strong>
             <span class="dates"><a href="https://github.com/Kuldeep1709/Expression-Evaluator-Eigen-CPP" target="_blank"
-                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+                rel="noopener">GitHub <i class="fa-brands fa-github"></i></a></span>
           </div>
           <ul class="circle-list">
             <li>Built a C++ expression evaluator tool for Eigen matrices, supporting efficient evaluation of algebraic
@@ -114,7 +118,7 @@
           <div class="project-header">
             <strong>Ultra Large Numbers in C++</strong>
             <span class="dates"><a href="https://github.com/Kuldeep1709/Ultra_Large_Numbers.git" target="_blank"
-                rel="noopener" style="font-style: italic;">Github <i class="fa-brands fa-github"></i></a></span>
+                rel="noopener">GitHub <i class="fa-brands fa-github"></i></a></span>
           </div>
           <ul class="circle-list">
             <li>For handling arbitrarily large numbers beyond 2<sup>64</sup> in C++, supporting basic arithmetic
@@ -127,7 +131,8 @@
       </ul>
     </section>
   </main>
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
+  <script src="bg.js?v=2"></script>
 </body>
 
 </html>
